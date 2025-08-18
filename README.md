@@ -1,0 +1,1 @@
+A Modern, fully responsive personal profile page made with HTML, CSS, and JavaScript. This project serves as a digital business card, allowing visitors to easily find and connect with your social media accounts and other links. The design is modern and clean, with a focus on usability across all devices.
